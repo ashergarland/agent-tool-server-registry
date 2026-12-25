@@ -14,3 +14,12 @@ Describe the catalog change and the repository evidence behind it.
 - [ ] This change contains no credentials, deployment identifiers, or personal
       information.
 - [ ] `npm run verify` passes locally.
+
+## Advisory contract review
+
+- [ ] Before any behavior change, proposed spec deltas and concrete positive and
+      negative acceptance examples were identified for owner review; for an
+      internal refactor, explain why behavior is unaffected.
+- [ ] Affected owners and versions or revisions, checks run, evidence, and
+      remaining gaps are recorded; the contract and guidance are synchronized in
+      this PR.
