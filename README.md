@@ -72,5 +72,5 @@ Validation is entirely offline. It never contacts GitHub or any server.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). Security reporting and limitations are
-in [SECURITY.md](SECURITY.md).
+Read the [catalog contribution and validation contract](CONTRIBUTING.md).
+Security reporting and limitations are in [SECURITY.md](SECURITY.md).
